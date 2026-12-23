@@ -1,5 +1,5 @@
 {% set name = "TensorWaves" %}
-{% set version = "0.5.0" %}
+{% set version = "0.5.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0]|lower }}/{{ name|lower }}/{{ name|lower }}-{{ version }}.tar.gz
-  sha256: 2fd050322a1b9e7047bf2edea7d8ec8ba5f6b16fdbf5d1ac9d1a3002aed9c3ab
+  sha256: a1fd6ad472513e637bb0ba6a98f489e5683f9bbd11cfaf37102da39564fe225f
 
 build:
   noarch: python
